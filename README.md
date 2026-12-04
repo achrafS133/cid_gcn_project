@@ -1,4 +1,4 @@
-# 🧪 CID-GCN: Effective Graph Convolutional Networks for Chemical-Induced Disease Relation Extraction
+#  CID-GCN: Effective Graph Convolutional Networks for Chemical-Induced Disease Relation Extraction
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python: 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
@@ -8,7 +8,7 @@ This project implements **CID-GCN**, a specialized Graph Convolutional Network a
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
 - **Multi-Dimensional Comparison**: Implementations of 11 different architectures:
   - **Proposed**: Gated CID-GCN
@@ -21,7 +21,7 @@ This project implements **CID-GCN**, a specialized Graph Convolutional Network a
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 cid_gcn_project/
@@ -44,7 +44,7 @@ cid_gcn_project/
 
 ---
 
-## 🛠️ Performance Benchmark
+##  Performance Benchmark
 
 The Gated CID-GCN remains the top performer by effectively managing gradient flow through long paths in the heterogeneous graph.
 
@@ -57,7 +57,7 @@ The Gated CID-GCN remains the top performer by effectively managing gradient flo
 
 ---
 
-## 🏁 Getting Started
+##  Getting Started
 
 ### 1. Prerequisites
 Ensure you have Python 3.8+ installed.
@@ -83,7 +83,7 @@ Open `code.ipynb` in VS Code or Jupyter Notebook to explore data, visualize grap
 
 ---
 
-## 📜 Methodology
+##  Methodology
 
 CID-GCN constructs a heterogeneous graph for each document:
 - **Mention Nodes**: Specific occurrences of chemicals/diseases.
@@ -99,7 +99,7 @@ CID-GCN constructs a heterogeneous graph for each document:
 
 ---
 
-## 📖 Citation
+##  Citation
 
 If you use this work in your research, please refer to the original paper:
 > *CID-GCN: an effective graph convolutional networks for chemical-induced disease relation extraction.*
